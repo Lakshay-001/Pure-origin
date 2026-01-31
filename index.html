@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pure Origin — Export Sourcing Partner</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Inter,sans-serif;
+    }
+
+    body{
+      background:#fff;
+      color:#111;
+      line-height:1.6;
+    }
+
+    header{
+      padding:25px 80px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      border-bottom:1px solid #eee;
+      position:sticky;
+      top:0;
+      background:white;
+      z-index:10;
+    }
+
+    header h1{
+      font-size:20px;
+      font-weight:800;
+      letter-spacing:2px;
+    }
+
+    nav a{
+      margin-left:25px;
+      text-decoration:none;
+      color:#111;
+      opacity:0.65;
+      font-weight:500;
+    }
+    nav a:hover{opacity:1;}
+
+    /* HERO */
+    .hero{
+      padding:90px 80px;
+      display:grid;
+      grid-template-columns:1.2fr 0.8fr;
+      gap:60px;
+      align-items:center;
+    }
+
+    .hero h2{
+      font-size:55px;
+      font-weight:800;
+      line-height:1.1;
+    }
+
+    .hero p{
+      margin-top:18px;
+      font-size:18px;
+      opacity:0.75;
+      max-width:520px;
+    }
+
+    .hero button{
+      margin-top:30px;
+      padding:14px 30px;
+      border:none;
+      border-radius:50px;
+      background:#111;
+      color:white;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .hero button:hover{
+      transform:scale(1.05);
+    }
+
+    .hero img{
+      width:100%;
+      border-radius:22px;
+      object-fit:cover;
+      box-shadow:0px 20px 70px rgba(0,0,0,0.15);
+    }
+
+    section{
+      padding:80px 80px;
+    }
+
+    section h3{
+      font-size:32px;
+      margin-bottom:25px;
+      font-weight:800;
+    }
+
+    /* SERVICES GRID */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:22px;
+      margin-top:25px;
+    }
+
+    .card{
+      border:1px solid #eee;
+      border-radius:20px;
+      padding:28px;
+      background:white;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      box-shadow:0px 20px 55px rgba(0,0,0,0.08);
+    }
+
+    .card img{
+      width:55px;
+      margin-bottom:15px;
+    }
+
+    .card h4{
+      font-size:18px;
+      margin-bottom:8px;
+      font-weight:700;
+    }
+
+    .card p{
+      opacity:0.7;
+      font-size:15px;
+    }
+
+    /* CATEGORY SECTION */
+    .category-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+      gap:22px;
+      margin-top:30px;
+    }
+
+    .category{
+      border-radius:20px;
+      overflow:hidden;
+      border:1px solid #eee;
+      background:white;
+      transition:0.3s;
+    }
+
+    .category:hover{
+      transform:translateY(-7px);
+      box-shadow:0px 20px 50px rgba(0,0,0,0.07);
+    }
+
+    .category img{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+      display:block;
+    }
+
+    .category h4{
+      padding:18px;
+      font-weight:700;
+    }
+
+    /* ENQUIRY BOX */
+    .choice-box{
+      text-align:center;
+      max-width:700px;
+      margin:auto;
+      border:1px solid #eee;
+      border-radius:22px;
+      padding:55px;
+      background:#fafafa;
+    }
+
+    .choice-box h2{
+      font-size:30px;
+      margin-bottom:15px;
+      font-weight:800;
+    }
+
+    .choice-buttons{
+      margin-top:30px;
+      display:flex;
+      justify-content:center;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+
+    .choice-buttons a{
+      padding:15px 30px;
+      border-radius:50px;
+      background:#111;
+      color:white;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .choice-buttons a:hover{
+      transform:scale(1.05);
+    }
+
+    footer{
+      padding:50px;
+      text-align:center;
+      opacity:0.6;
+      border-top:1px solid #eee;
+    }
+
+    @media(max-width:900px){
+      header,.hero,section{padding:35px;}
+      .hero{grid-template-columns:1fr;}
+      .hero h2{font-size:40px;}
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<header>
+  <h1>PURE ORIGIN</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#categories">Categories</a>
+    <a href="#enquiry">Enquiry</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h2>Export Sourcing & Trade Facilitation From India</h2>
+    <p>
+      Pure Origin connects international buyers with trusted Indian manufacturers.
+      We coordinate sourcing, quotations, and export support across agricultural
+      and eco-friendly product categories.
+    </p>
+
+    <button onclick="document.getElementById('enquiry').scrollIntoView({behavior:'smooth'})">
+      Request a Quote
+    </button>
+  </div>
+
+  <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=900&q=80">
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h3>About Pure Origin</h3>
+  <p style="max-width:850px;font-size:18px;opacity:0.75;">
+    Pure Origin is an India-based export sourcing and trade facilitation agency.
+    We act as a professional intermediary connecting overseas buyers with verified
+    Indian suppliers, ensuring smooth coordination and trusted global trade.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h3>Services Offered</h3>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135706.png">
+      <h4>Export Sourcing</h4>
+      <p>Identifying and matching buyer requirements with trusted manufacturers.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/942/942748.png">
+      <h4>Buyer–Supplier Coordination</h4>
+      <p>Managing communication, pricing, documentation, and specifications.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3022/3022255.png">
+      <h4>Trade Facilitation</h4>
+      <p>Supporting FOB/CIF quotations and export coordination through partners.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1907/1907550.png">
+      <h4>Commission Representation</h4>
+      <p>Transparent intermediary services for long-term international trade.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <h3>Product Categories</h3>
+
+  <div class="category-grid">
+
+    <div class="category">
+      <img src="https://images.unsplash.com/photo-1589927986089-35812388d1f4?auto=format&fit=crop&w=900&q=80">
+      <h4>Agricultural Products</h4>
+    </div>
+
+    <div class="category">
+      <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=900&q=80">
+      <h4>Cocopeat & Coir Products</h4>
+    </div>
+
+    <div class="category">
+      <img src="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=900&q=80">
+      <h4>Eco-Friendly Garden Products</h4>
+    </div>
+
+    <div class="category">
+      <img src="https://images.pexels.com/photos/4503268/pexels-photo-4503268.jpeg?auto=compress&cs=tinysrgb&w=800"
+     alt="Organic Growing Media">
+
+
+
+      <h4>Organic Growing Media</h4>
+    </div>
+
+  </div>
+</section>
+
+<!-- ENQUIRY -->
+<section id="enquiry">
+  <div class="choice-box">
+    <h2>Are you a Buyer or a Seller?</h2>
+    <p>Select the appropriate portal to continue.</p>
+
+    <div class="choice-buttons">
+      <a href="buyer.html">Buyer Enquiry Portal</a>
+      <a href="seller.html">Seller Partnership Portal</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Pure Origin — Export Sourcing Partner From India
+</footer>
+
+</body>
+</html>
